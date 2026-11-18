@@ -31,6 +31,7 @@ Before that, a BS in Computer Science from PUCIT, University of the Punjab (2011
 
 ## Selected publications
 
+* [A Provenance-Aware Core Calculus for Triton-Distributed Synchronization](files/td-formal-model.pdf). Baber Rehman. Draft.
 * [Disjoint Polymorphism with Intersection and Union Types](files/FTFJP24.pdf). Baber Rehman and Bruno C. d. S. Oliveira. FTfJP 2024.
 * [A Blend of Intersection Types and Union Types](files/baber_thesis.pdf). Baber Rehman. PhD dissertation, 2023.
 * [Correctness-by-Construction meets Refinement Types](https://conf.researchr.org/track/ecoop-issta-2023/FTfJP-2023). Baber Rehman. FTfJP 2023.

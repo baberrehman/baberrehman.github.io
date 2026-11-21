@@ -51,6 +51,8 @@ Before that, a BS in Computer Science from PUCIT, University of the Punjab (2011
 
 ## Service
 
+Organizer of [LLVM Social Hong Kong](https://www.meetup.com/llvm-social-hong-kong/).
+
 Program committees and artifact evaluation, newest first.
 
 * 2027: FormaliSE (AEC)

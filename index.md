@@ -29,6 +29,41 @@ PhD in Computer Science, University of Hong Kong (2018–2023), supervised by [B
 
 Before that, a BS in Computer Science from PUCIT, University of the Punjab (2011–2015).
 
+## Honors
+
+* Second in the BS Computer Science class (2/191), University of the Punjab, Lahore (2011–2015).
+* Second place, SOFTEC 2015 ACM-ICPC, FAST-NU Lahore (team Code:Threads).
+* Second place, SOFTEC 2014 ACM-ICPC, FAST-NU Lahore (team Code:Threads).
+* Second place, Speed Programming, APTA 2014, GCU Lahore (team Code:Threads).
+
+## Service
+
+Organizer of [LLVM Social Hong Kong](https://www.meetup.com/llvm-social-hong-kong/).
+
+* Postgraduate student representative, Department of Computer Science, University of Hong Kong (Sep 2018–Aug 2019).
+* Member of the Postgraduate Task Force on Accommodation Needs, Graduate School, University of Hong Kong (Oct 2018–Aug 2019).
+
+Program committees and artifact evaluation, newest first.
+
+* 2027: FormaliSE (AEC)
+* 2026: ECOOP (PC), OOPSLA (AEC), POPL (AEC)
+* 2025: ECOOP (AEC), OOPSLA (PC), PLDI (AEC)
+* 2024: ECOOP (AEC, ERC), POPL (AEC), PLDI (AEC), ISSTA (AEC)
+* 2023: ECOOP (AEC, ERC), POPL (AEC), ATC (AEC), OSDI (AEC)
+* 2022: ECOOP (AEC, ERC), APLAS (AEC)
+
+## Teaching
+
+Teaching assistant for Functional Programming and Principles of Programming Languages at the University of Hong Kong. Visiting lecturer and teaching assistant at the University of the Punjab. Resident tutor at New College, HKU, from 2019 to 2023.
+
+## Scholarships
+
+* ACM PLMW@ICFP funding to attend ICFP 2019 in Berlin, Germany.
+* Pilot Scheme funding from the University of Hong Kong to attend OPLSS 2019 in Eugene, USA.
+* Partial funding from OPLSS 2019 to attend the summer school in Eugene, USA.
+* University Postgraduate Fellowship from the University of Hong Kong for the four-year PhD (2018–2022).
+* Merit-based scholarship from PUCIT, University of the Punjab, awarded three times.
+
 ## Selected publications
 
 * [A Provenance-Aware Core Calculus for Triton-Distributed Synchronization](files/td-formal-model.pdf). Baber Rehman. Draft.
@@ -48,23 +83,6 @@ Before that, a BS in Computer Science from PUCIT, University of the Punjab (2011
 
 * [Union Types with Disjoint Switches](files/switches_ecoop2022_artifact.pdf). ECOOP 2022.
 * [The Duality of Subtyping](files/duo_ecoop2020_artifact.pdf). ECOOP 2020.
-
-## Service
-
-Organizer of [LLVM Social Hong Kong](https://www.meetup.com/llvm-social-hong-kong/).
-
-Program committees and artifact evaluation, newest first.
-
-* 2027: FormaliSE (AEC)
-* 2026: ECOOP (PC), OOPSLA (AEC), POPL (AEC)
-* 2025: ECOOP (AEC), OOPSLA (PC), PLDI (AEC)
-* 2024: ECOOP (AEC, ERC), POPL (AEC), PLDI (AEC), ISSTA (AEC)
-* 2023: ECOOP (AEC, ERC), POPL (AEC), ATC (AEC), OSDI (AEC)
-* 2022: ECOOP (AEC, ERC), APLAS (AEC)
-
-## Teaching
-
-Teaching assistant for Functional Programming and Principles of Programming Languages at the University of Hong Kong. Visiting lecturer and teaching assistant at the University of the Punjab. Resident tutor at New College, HKU, from 2019 to 2023.
 
 ## Contact
 

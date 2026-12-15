@@ -45,7 +45,7 @@ Organizer of [LLVM Social Hong Kong](https://www.meetup.com/llvm-social-hong-kon
 
 Program committees and artifact evaluation, newest first.
 
-* 2027: FormaliSE (AEC)
+* 2027: FormaliSE (AEC), EuroLLVM (PC)
 * 2026: ECOOP (PC), OOPSLA (AEC), POPL (AEC)
 * 2025: ECOOP (AEC), OOPSLA (PC), PLDI (AEC)
 * 2024: ECOOP (AEC, ERC), POPL (AEC), PLDI (AEC), ISSTA (AEC)
